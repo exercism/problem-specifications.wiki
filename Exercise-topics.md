@@ -8,6 +8,7 @@ Please keep the following in alphabetical order for quick lookup and add any top
 
 ## Quick reference
 
+* [Abstract Data Types](#abstract-data-types)
 * [Arithmetic](#arithmetic)
 * [Arrays](#arrays)
 * [Bitwise-operations](#bitwise-operations)
@@ -15,10 +16,20 @@ Please keep the following in alphabetical order for quick lookup and add any top
 * [Linked lists](#linked-lists)
 * [Loops](#loops)
 * [Mappings](#mappings)
+* [Message passing concurrency](#message-passing-concurrency)
+* [Objects](#objects)
 * [Pattern matching](#pattern-matching)
 * [Recursion](#recursion)
+* [Regular expressions](#regular-expressions)
+* [Shared state concurrency](#shared-state-concurrency)
 
 ## Full description
+
+### Abstract Data Types
+
+*YAML: `"abstract data types"`*
+
+Use of abstract data types, think Haskell's `data` keyword and Rust's `enum`.
 
 ### Arithmetic
 
@@ -56,6 +67,18 @@ Use of (single or double) linked lists. In many functional and logic languages s
 
 Use of mappings. Mappings are associative data structures also known as dictionaries, maps, objects (in Javascript) and hashes (in Perl/Ruby). If you have a data structure that supports looking up a value by some string key it's a mapping.
 
+### Message passing concurrency
+
+*YAML: `"message passing concurrency"`*
+
+Use of message passing to implement concurrency (non-shared-state concurrency). For example Erlang messages and Go channels.
+
+### Objects
+
+*YAML: `"objects"`*
+
+Use of objects in an object-oriented sense. That is, objects encapsulate data so that the (only or preferred) way to manipulate the data is through methods on the object.
+
 ### Pattern matching
 
 *YAML: `"pattern matching"`*
@@ -73,3 +96,15 @@ Use of loop constructs like `for` and `while`.
 *YAML: `"recursion"`*
 
 Use of directly or indirectly recursive calls. E.g. `foo(n)` calls `foo(n-1)`.
+
+### Regular expressions
+
+*YAML: `"regular expressions"`*
+
+Use of regular expressions (regexes).
+
+### Shared state concurrency
+
+*YAML: `"shared state concurrency"`*
+
+Use of mutual exclusion locks (mutexes) or other synchronization mechanisms to allow multiple threads to access the same memory or resource.
