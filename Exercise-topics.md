@@ -8,12 +8,68 @@ Please keep the following in alphabetical order for quick lookup and add any top
 
 ## Quick reference
 
+* [Arithmetic](#arithmetic)
+* [Arrays](#arrays)
+* [Bitwise-operations](#bitwise-operations)
+* [Conditionals](#conditionals)
+* [Linked lists](#linked-lists)
+* [Loops](#loops)
+* [Mappings](#mappings)
+* [Pattern matching](#pattern-matching)
 * [Recursion](#recursion)
 
 ## Full description
 
+### Arithmetic
+
+*YAML: `"arithmetic"`*
+
+The exercise involves more than basic arithmetic. For example exercises related to prime numbers have this topic since prime numbers are not trivial calculus.
+
+### Arrays
+
+*YAML: `"arrays"`*
+
+Use of arrays. Arrays can be described as ordered collections in which access to every element takes an equal amount of time. Python's lists are thus arrays, not linked lists (which take less time for retrieving elements closer to the start).
+
+### Bitwise operations
+
+*YAML: `"bitwise operations"`*
+
+Use of bitwise operations such as bitwise and (`&` in many languages) and left shift (`<<`).
+
+### Conditionals
+
+*YAML: `"conditionals"`*
+
+Use of `if`-like constructs and `switch`-like constructs (such as Ruby's `case`).
+
+### Linked lists
+
+*YAML: `"linked lists"`*
+
+Use of (single or double) linked lists. In many functional and logic languages single linked lists are the common collection types. Note that Python's lists are not linked lists, they're more accurately described as arrays (and are usually implemented that way under the hood).
+
+### Mappings
+
+*YAML: `"mappings"`*
+
+Use of mappings. Mappings are associative data structures also known as dictionaries, maps, objects (in Javascript) and hashes (in Perl/Ruby). If you have a data structure that supports looking up a value by some string key it's a mapping.
+
+### Pattern matching
+
+*YAML: `"pattern matching"`*
+
+Use of pattern matching constructs like `match` in Rust or function argument matching in Elixir/Haskell.
+
+### Loops
+
+*YAML: `"loops"`*
+
+Use of loop constructs like `for` and `while`.
+
 ### Recursion
 
-*YAML: `recursion`*
+*YAML: `"recursion"`*
 
 Use of directly or indirectly recursive calls. E.g. `foo(n)` calls `foo(n-1)`.
