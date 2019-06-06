@@ -1,4 +1,4 @@
-Welcome to the x-common wiki!
+Welcome to the problem-specifications wiki!
 
 This wiki contains information related to tracks and exercises. It's mostly interesting for developers of exercises.
 
